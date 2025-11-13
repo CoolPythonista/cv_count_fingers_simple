@@ -1,0 +1,5 @@
+Install:
+
+- pip install opencv-python
+- pip install cvzone
+- pip install mediapipe
